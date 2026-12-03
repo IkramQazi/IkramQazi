@@ -62,13 +62,4 @@ React web apps, a WebSocket chat and a MongoDB social platform with JWT auth.
 
 <br>
 
-### Activity
-
-<p>
-  <img src="https://github-stats-extended.vercel.app/api?username=IkramQazi&show_icons=true&count_private=true&hide_border=true&bg_color=0a0a0a&title_color=ededea&text_color=a3a3a0&icon_color=ff5b1f&ring_color=ff5b1f" alt="GitHub stats" height="165">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=IkramQazi&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ededea&text_color=a3a3a0" alt="Top languages" height="165">
-</p>
-
-<br>
-
 <sub>BS Computer Science, Institute of Space Technology · 3.65 CGPA · Final-Year Project Medalist · Rawalpindi, Pakistan</sub>
