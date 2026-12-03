@@ -62,4 +62,12 @@ React web apps, a WebSocket chat and a MongoDB social platform with JWT auth.
 
 <br>
 
+### Activity
+
+<img src="https://raw.githubusercontent.com/IkramQazi/IkramQazi/output/stats.svg" alt="Contributions and streaks" width="100%">
+
+<img src="https://raw.githubusercontent.com/IkramQazi/IkramQazi/output/snake.svg" alt="Contribution graph" width="100%">
+
+<br>
+
 <sub>BS Computer Science, Institute of Space Technology · 3.65 CGPA · Final-Year Project Medalist · Rawalpindi, Pakistan</sub>
